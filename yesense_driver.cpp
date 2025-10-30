@@ -1,4 +1,3 @@
-// yesense_imu.cpp
 #include "yesense_driver.hpp"
 
 YesenseIMU::YesenseIMU(const std::string& port, int baud_rate, int buf_size)
@@ -189,6 +188,6 @@ void YesenseIMU::setCovariances(double linear_acceleration_stddev, double angula
 
 void YesenseIMU::setFrameID(const std::string& frame_id) {
     frame_id_ = frame_id;
-    imu_data_.frame_id = frame_id_;
-    imu_pose_.frame_id = frame_id_;
+    imu_data_.frame_id = frame_id;
+    imu_pose_.frame_id = frame_id;
 }
