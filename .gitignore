@@ -1,0 +1,46 @@
+# Build artifacts
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled object files
+*.o
+*.obj
+
+# Static / shared libs
+*.a
+*.so
+*.dylib
+
+# Executables
+test_yesense_imu
+*.exe
+
+# Backup and temporary files
+*~
+*.swp
+*.bak
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python virtualenv
+venv/
+env/
+
+# Misc
+.coverage
+.cache/
+*.pyc
